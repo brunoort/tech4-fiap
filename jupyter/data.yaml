@@ -1,0 +1,9 @@
+
+path: /Users/pedromarquardt/dev/estudos/tech-challenger/women-health/jupyter/yolo_endometriosis
+train: train/images
+val: val/images
+
+# Classes: o primeiro número do seu label (0 ou 1) corresponde a estes nomes
+names:
+  0: no_endometriosis
+  1: endometriosis
